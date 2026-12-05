@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Politique de confidentialité — Plateau</title>
+    <meta
+      name="description"
+      content="Plateau fonctionne entièrement hors ligne, n'affiche aucune publicité et ne collecte aucune donnée personnelle."
+    />
+    <style>
+      :root {
+        --fond: #f4f4f7;
+        --surface: #ffffff;
+        --texte: #16161c;
+        --attenue: #61616f;
+        --trait: #dcdce4;
+        --accent: #5b8def;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --fond: #0b0b0f;
+          --surface: #16161c;
+          --texte: #f2f2f6;
+          --attenue: #a2a2b4;
+          --trait: #2a2a35;
+          --accent: #7ba4f4;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 40px 16px 80px;
+        background: var(--fond);
+        color: var(--texte);
+        font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      main { max-width: 720px; margin: 0 auto; }
+      h1 { font-size: 30px; letter-spacing: -0.6px; margin: 0 0 4px; }
+      h2 { font-size: 20px; letter-spacing: -0.2px; margin: 40px 0 10px; }
+      .date { color: var(--attenue); font-size: 14px; margin: 0 0 32px; }
+      .resume {
+        background: var(--surface);
+        border: 1px solid var(--trait);
+        border-left: 3px solid var(--accent);
+        border-radius: 12px;
+        padding: 18px 20px;
+      }
+      table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
+      th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--trait); vertical-align: top; }
+      th { color: var(--attenue); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 0.4px; }
+      code { background: var(--surface); border: 1px solid var(--trait); border-radius: 5px; padding: 1px 5px; font-size: 14px; }
+      .aremplir { background: #f0a03033; border-radius: 4px; padding: 1px 6px; font-weight: 600; font-family: monospace; }
+      a { color: var(--accent); }
+      footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--trait); color: var(--attenue); font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Politique de confidentialité</h1>
+      <p class="date">Application <strong>Plateau</strong> — dernière mise à jour : 2 décembre 2026</p>
+
+      <p class="resume">
+        Plateau fonctionne entièrement hors ligne. L’application n’affiche
+        aucune publicité, ne demande aucun compte et ne communique avec aucun
+        serveur : aucune donnée n’est collectée ni transmise, ni à l’éditeur
+        ni à un tiers. Votre progression reste sur votre appareil.
+      </p>
+
+      <h2>Qui édite l’application</h2>
+      <table>
+        <tr><th>Éditeur</th><td>EMINCANOZEN</td></tr>
+        <tr><th>Contact</th><td><a href="mailto:developer@emincanozen.com">developer@emincanozen.com</a></td></tr>
+      </table>
+
+      <h2>Données enregistrées sur votre appareil</h2>
+      <p>
+        L’application écrit deux entrées dans le stockage local, sous le préfixe
+        <code>plateau:v1:</code>. Elles ne quittent jamais l’appareil.
+      </p>
+      <table>
+        <tr><th>Clé</th><th>Contenu</th></tr>
+        <tr>
+          <td><code>settings</code></td>
+          <td>Thème clair ou sombre, vibrations, sons, animations réduites, affichage des règles.</td>
+        </tr>
+        <tr>
+          <td><code>progress</code></td>
+          <td>Meilleurs scores, parties jouées, victoires et défaites, jeux favoris.</td>
+        </tr>
+      </table>
+      <p>
+        Ces données ne contiennent aucune information permettant de vous identifier :
+        ni nom, ni adresse, ni identifiant d’appareil. Elles disparaissent à la
+        désinstallation, et peuvent être effacées à tout moment depuis
+        <strong>Réglages → Réinitialiser scores et favoris</strong>.
+      </p>
+
+      <h2>Ce que l’application ne fait pas</h2>
+      <ul>
+        <li>aucune publicité, et aucun identifiant publicitaire ;</li>
+        <li>aucun outil de mesure d’audience ou d’analyse ;</li>
+        <li>aucun rapport d’incident envoyé automatiquement ;</li>
+        <li>aucun compte, aucune connexion, aucun réseau social intégré ;</li>
+        <li>aucun achat intégré, aucun lien sortant, aucune interaction entre utilisateurs.</li>
+      </ul>
+      <p>
+        L’éditeur n’exploite aucun serveur et ne reçoit donc aucune donnée
+        vous concernant. Aucune donnée n’est transférée hors de votre appareil,
+        dans l’Union européenne ou ailleurs.
+      </p>
+
+      <h2>Permissions</h2>
+      <p>Aucune autorisation ne vous est demandée à l’écran.</p>
+      <table>
+        <tr><th>Plateforme</th><th>Permission</th><th>Pourquoi</th></tr>
+        <tr><td>Android</td><td><code>VIBRATE</code></td><td>Retour haptique. Désactivable dans les réglages.</td></tr>
+        <tr>
+          <td>Android</td>
+          <td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>WAKE_LOCK</code></td>
+          <td>Permissions techniques ajoutées automatiquement par le socle de l’application et par son lecteur audio. Plateau ne s’en sert pas pour communiquer : aucune donnée n’est envoyée.</td>
+        </tr>
+        <tr><td>iOS</td><td>Aucune</td><td>—</td></tr>
+      </table>
+      <p>
+        Ni localisation, ni contacts, ni appareil photo, ni microphone, ni
+        notifications, ni identifiant publicitaire. Les permissions de ce type
+        qu’ajouteraient des bibliothèques sont <strong>explicitement retirées</strong>
+        du paquet.
+      </p>
+
+      <h2>Enfants</h2>
+      <p>
+        Plateau s’adresse à un public général. L’application ne comporte ni
+        publicité, ni achat intégré, ni lien sortant, ni interaction entre
+        utilisateurs, et ne collecte aucune donnée.
+      </p>
+
+      <h2>Vos droits</h2>
+      <p>
+        L’éditeur ne détenant aucun fichier vous concernant, vos données
+        restent sous votre seul contrôle : les réglages de l’application les
+        effacent définitivement, et la désinstallation les supprime. Pour toute
+        question, écrivez à l’adresse de contact ci-dessus. Vous pouvez
+        également introduire une réclamation auprès de l’autorité de contrôle
+        de votre pays — en France, la <a href="https://www.cnil.fr/">CNIL</a>.
+      </p>
+
+      <h2>Modifications</h2>
+      <p>
+        Toute évolution sera publiée à cette adresse avec une nouvelle date. Un
+        changement affectant les données traitées sera mis en ligne avant la
+        version de l’application concernée.
+      </p>
+
+      <footer>
+        Questions : <a href="mailto:developer@emincanozen.com">developer@emincanozen.com</a>.
+      </footer>
+    </main>
+  </body>
+</html>

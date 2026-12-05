@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plateau</title><meta name="description" content="100 jeux en une seule application. Hors ligne, sans compte, sans publicité."><style>
+:root{--fond:#f4f4f7;--surface:#fff;--texte:#16161c;--attenue:#61616f;--trait:#dcdce4;--accent:#5b5bd6}
+@media (prefers-color-scheme:dark){:root{--fond:#0b0b0f;--surface:#16161c;--texte:#f2f2f6;--attenue:#a2a2b4;--trait:#2a2a35}}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.6 -apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:960px;margin:0 auto;padding:48px 20px 64px}
+.tete{display:flex;gap:20px;align-items:center}.tete img{width:96px;height:96px;border-radius:22px;box-shadow:0 6px 20px #0002}
+h1{font-size:40px;margin:0;letter-spacing:-1px}.acc{color:var(--attenue);font-size:19px;margin:4px 0 0}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+.store{display:inline-flex;flex-direction:column;padding:10px 20px;border-radius:12px;background:var(--texte);color:var(--fond);text-decoration:none;min-width:190px}
+.store small{opacity:.7;font-size:12px}.store b{font-size:18px}.store.bientot{opacity:.55;cursor:default}
+.galerie{display:flex;gap:14px;overflow-x:auto;padding:8px 0 16px;scroll-snap-type:x mandatory}
+.galerie img{height:520px;border-radius:16px;border:1px solid var(--trait);scroll-snap-align:start}
+ul{padding-left:20px}footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--trait);color:var(--attenue);font-size:14px}
+a{color:var(--accent)}
+</style></head>
+<body><main>
+<div class="tete"><img src="img/icone.png" alt="Icône Plateau"><div><h1>Plateau</h1><p class="acc">100 jeux en une seule application. Hors ligne, sans compte, sans publicité.</p></div></div>
+<div class="stores">
+  <span class="store bientot" title="Lien ajouté dès la publication"><small>Bientôt sur</small><b>Google Play</b></span>
+  <span class="store bientot" title="Lien ajouté dès la publication"><small>Bientôt sur</small><b>l’App Store</b></span>
+</div>
+<div class="galerie"><img src="img/01-catalogue.png" alt="Capture Plateau" loading="lazy"><img src="img/02-sudoku.png" alt="Capture Plateau" loading="lazy"><img src="img/03-echecs.png" alt="Capture Plateau" loading="lazy"><img src="img/04-solitaire.png" alt="Capture Plateau" loading="lazy"></div>
+<ul><li>20 jeux de plateau : échecs, backgammon, dames, othello…</li><li>20 jeux de cartes : solitaire, FreeCell, araignée, président…</li><li>20 casse-têtes : sudoku, démineur, 2048, nonogram…</li><li>20 jeux d’arcade, 10 jeux de dés, 10 jeux de papier-crayon</li><li>Fonctionne sans Internet, aucune donnée collectée</li></ul>
+<p>Disponible prochainement sur Android et iPhone.</p>
+<footer>Éditeur : EMINCANOZEN · Contact : <a href="mailto:developer@emincanozen.com">developer@emincanozen.com</a> · <a href="confidentialite/">Politique de confidentialité</a> · <a href="../">Toutes les applications</a></footer>
+</main></body></html>
